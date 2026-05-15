@@ -1,0 +1,56 @@
+# FIAP Bank ATM - Checkpoint 2
+
+Refatoração do FIAP Bank ATM aplicando **Orientação a Objetos** e **Domain-Driven Design (DDD)**.
+
+---
+
+## 📋 Resumo
+
+Sistema bancário com autenticação, operações de depósito/saque e histórico de movimentações em 4 camadas profissionais.
+
+---
+
+## 🏗️ Estrutura
+
+src/br/com/fiapbank/
+├── model/           (Entidades, Value Objects, Classes Abstratas)
+├── application/     (Services, Factory, Main)
+├── presentation/    (Controller, InputCapture)
+└── infrastructure/  (Pronto para expansão)
+
+
+---
+
+## ✅ Características
+
+- ✅ Zero primitivos (Integer, Boolean, BigDecimal, String)
+- ✅ Value Objects com equals()
+- ✅ Template Method Pattern
+- ✅ Singleton + Factory Pattern
+- ✅ Histórico com LocalDateTime
+- ✅ Senha forte (regex)
+- ✅ 3 tentativas de autenticação
+- ✅ DDD em 4 camadas
+
+---
+
+## 🚀 Como Compilar
+
+```bash
+cd src
+javac -d ../bin br/com/fiapbank/model/*.java \
+                 br/com/fiapbank/application/*.java \
+                 br/com/fiapbank/presentation/*.java
+```
+
+---
+
+## ▶️ Como Executar
+
+```bash
+cd ../bin
+java br.com.fiapbank.application.Main
+```
+
+---
+
